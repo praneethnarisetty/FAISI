@@ -27,8 +27,18 @@ const png = (size) => sharp(Buffer.from(icon), { density: 72 * (size / 180) * 2 
 
 await sharp(Buffer.from(og)).png().toFile('public/og.png');
 writeFileSync('public/apple-touch-icon.png', await png(180));
-writeFileSync('public/favicon-48.png', await png(48));
-writeFileSync('public/favicon-96.png', await png(96));
+
+// Browser-tab icons: the mark alone on a transparent background, in the site's
+// ink for light mode and white for dark mode. The page picks one by colour scheme.
+const tab = (color) => `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180">
+  <g transform="translate(90 90) scale(1.3)">${bands.replaceAll('#211f1f', color)}</g>
+</svg>`;
+const tabPng = (color, size) =>
+  sharp(Buffer.from(tab(color)), { density: 72 * (size / 180) * 2 }).resize(size, size).png().toBuffer();
+for (const [name, color] of [['light', '#211f1f'], ['dark', '#ffffff']]) {
+  writeFileSync(`public/favicon-${name}-48.png`, await tabPng(color, 48));
+  writeFileSync(`public/favicon-${name}-96.png`, await tabPng(color, 96));
+}
 writeFileSync('public/icon-192.png', await png(192));
 writeFileSync('public/icon-512.png', await png(512));
 
