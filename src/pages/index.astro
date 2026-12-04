@@ -3,7 +3,8 @@ import '@fontsource-variable/newsreader';
 import nameFont from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 
 const name = 'Frontier AI Safety Institute';
-const title = `${name} (FAISI)`;
+const title = name; // shown in the browser tab
+const shareTitle = `${name} (FAISI)`; // shown in link previews
 const description =
   'The Frontier AI Safety Institute (FAISI) advances safe, secure, and reliable AI through scientific research, open-source engineering, and education.';
 
@@ -85,7 +86,7 @@ const schema = {
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={name} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={shareTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={image} />
@@ -95,7 +96,7 @@ const schema = {
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={shareTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
 
