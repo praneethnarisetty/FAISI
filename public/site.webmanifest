@@ -1,0 +1,13 @@
+{
+  "name": "Frontier AI Safety Institute",
+  "short_name": "FAISI",
+  "description": "The Frontier AI Safety Institute (FAISI) advances safe, secure, and reliable AI through scientific research, open-source engineering, and education.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fcfbf7",
+  "theme_color": "#fcfbf7",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

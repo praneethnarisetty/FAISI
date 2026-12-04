@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 140 140">
+  <style>
+    path { fill: #211f1f; stroke: #211f1f; stroke-width: 3; stroke-linejoin: round; }
+    @media (prefers-color-scheme: dark) { path { fill: #fcfbf7; stroke: #fcfbf7; } }
+  </style>
+  <g transform="rotate(-45)">
+    <path d="M-52.82-31.5A61.5 61.5 0 0 1 52.82-31.5Z" />
+    <path d="M-59.33-16.2H59.33A61.5 61.5 0 0 1 59.33 16.2H-59.33A61.5 61.5 0 0 1-59.33-16.2Z" />
+    <path d="M52.82 31.5A61.5 61.5 0 0 1-52.82 31.5Z" />
+  </g>
+</svg>

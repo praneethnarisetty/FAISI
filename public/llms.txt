@@ -1,0 +1,18 @@
+# Frontier AI Safety Institute (FAISI)
+
+> The Frontier AI Safety Institute (FAISI) advances the safety, security, and reliability of artificial intelligence systems through scientific research, open-source engineering, and education. It turns safety research into practical tools anyone can use and trains the researchers and engineers who build them.
+
+Also known as: FAISI, FrontierAISI.
+Website: https://faisi.org/
+
+## Programs
+
+- Education and field-building: a free training program in AI safety and security, covering machine learning fundamentals, interpretability, evaluations, adversarial robustness, and secure deployment of AI systems.
+- Research track: a mentored research fellowship on practical safety and security problems, such as defending against prompt injection, detecting model misuse, evaluating model reliability, and securing AI-enabled software. Results are published openly.
+- Engineering track: a mentored engineering fellowship that turns published safety research into open-source software tools, released free of charge with documentation and tutorials.
+
+## Official accounts
+
+- [LinkedIn](https://www.linkedin.com/company/FrontierAISI)
+- [X](https://x.com/FrontierAISI)
+- [GitHub](https://github.com/FrontierAISI)
